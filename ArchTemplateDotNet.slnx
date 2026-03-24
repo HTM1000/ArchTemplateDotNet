@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ArchTemplateDotNet.API/ArchTemplateDotNet.API.csproj" />
+  <Project Path="ArchTemplateDotNet.Application/ArchTemplateDotNet.Application.csproj" />
+  <Project Path="ArchTemplateDotNet.Domain/ArchTemplateDotNet.Domain.csproj" />
+  <Project Path="ArchTemplateDotNet.Infrastructure/ArchTemplateDotNet.Infrastructure.csproj" />
+</Solution>
